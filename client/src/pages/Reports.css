@@ -1,0 +1,151 @@
+
+.reports-page {
+    min-height: 100vh;
+    padding: 25px;
+    background: #f5f7fc;
+    font-family: Arial, sans-serif;
+    box-sizing: border-box;
+}
+
+.reports-navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 15px 20px;
+    margin-bottom: 30px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+.reports-navbar h2 {
+    color: #263b80;
+    margin: 0;
+}
+
+.reports-navbar div {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.reports-navbar button {
+    padding: 10px 13px;
+    border: none;
+    border-radius: 7px;
+    background: #edf0fa;
+    color: #263b80;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.reports-navbar button:hover {
+    background: #dce3f7;
+}
+
+.reports-navbar .reports-active {
+    background: #263b80;
+    color: white;
+}
+
+.reports-navbar .reports-logout {
+    background: #c0392b;
+    color: white;
+}
+
+.reports-container {
+    max-width: 1150px;
+    margin: auto;
+}
+
+.reports-container h1 {
+    color: #263b80;
+    margin-bottom: 8px;
+}
+
+.reports-container h2 {
+    color: #263b80;
+    margin-top: 25px;
+}
+
+.reports-subtitle {
+    color: #777;
+}
+
+.reports-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+    gap: 18px;
+    margin: 22px 0 30px;
+}
+
+.report-card {
+    background: white;
+    padding: 22px;
+    border-radius: 12px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    border-left: 4px solid #5266b5;
+}
+
+.report-card h3 {
+    color: #263b80;
+    font-size: 30px;
+    margin: 0 0 10px;
+}
+
+.report-card p {
+    color: #666;
+    margin: 0;
+}
+
+.reports-section {
+    background: white;
+    padding: 22px;
+    margin: 25px 0;
+    border-radius: 12px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+.reports-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.reports-section table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 600px;
+}
+
+.reports-section th,
+.reports-section td {
+    padding: 13px;
+    border-bottom: 1px solid #eee;
+    text-align: left;
+    font-size: 14px;
+}
+
+.reports-section th {
+    background: #f0f3fb;
+    color: #263b80;
+}
+
+.reports-section tr:hover {
+    background: #f9faff;
+}
+
+.reports-error {
+    color: #c0392b;
+}
+
+@media (max-width: 700px) {
+    .reports-page {
+        padding: 12px;
+    }
+
+    .reports-section {
+        padding: 14px;
+    }
+}

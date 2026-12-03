@@ -1,0 +1,262 @@
+
+.training-page {
+    min-height: 100vh;
+    padding: 25px;
+    background: #f5f7fc;
+    font-family: Arial, sans-serif;
+    box-sizing: border-box;
+}
+
+.training-navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 30px;
+    padding: 15px 20px;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+.training-brand {
+    margin: 0;
+    color: #263b80;
+    font-size: 24px;
+}
+
+.training-nav-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.training-nav-links button {
+    padding: 10px 13px;
+    border: none;
+    border-radius: 7px;
+    background: #edf0fa;
+    color: #263b80;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.training-nav-links button:hover {
+    background: #dce3f7;
+}
+
+.training-nav-links .training-active {
+    background: #263b80;
+    color: white;
+}
+
+.training-nav-links .training-logout {
+    background: #c0392b;
+    color: white;
+}
+
+.training-container {
+    max-width: 1100px;
+    margin: auto;
+}
+
+.training-heading {
+    margin-bottom: 25px;
+}
+
+.training-heading h1 {
+    margin-bottom: 8px;
+    color: #263b80;
+    font-size: 30px;
+}
+
+.training-heading p {
+    color: #777;
+}
+
+.training-form-card,
+.training-card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.05);
+}
+
+.training-form-card {
+    margin-bottom: 35px;
+}
+
+.training-form-card h2,
+.training-list-section h2 {
+    color: #263b80;
+    margin-top: 0;
+    margin-bottom: 22px;
+}
+
+.training-form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+}
+
+.training-field {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 17px;
+}
+
+.training-field label {
+    margin-bottom: 8px;
+    color: #333;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.training-field input,
+.training-field select,
+.training-field textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #dce0e9;
+    border-radius: 7px;
+    box-sizing: border-box;
+    font-family: inherit;
+    font-size: 14px;
+    outline: none;
+}
+
+.training-field input:focus,
+.training-field select:focus,
+.training-field textarea:focus {
+    border-color: #5266b5;
+    box-shadow: 0 0 0 3px rgba(82, 102, 181, 0.1);
+}
+
+.training-field textarea {
+    resize: vertical;
+}
+
+.training-form-actions,
+.training-card-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.training-primary-btn,
+.training-cancel-btn,
+.training-card-actions button {
+    padding: 11px 18px;
+    border: none;
+    border-radius: 7px;
+    background: #263b80;
+    color: white;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.training-cancel-btn {
+    background: #777;
+}
+
+.training-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+}
+
+.training-card {
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.training-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 7px 18px rgba(0, 0, 0, 0.08);
+}
+
+.training-card-top {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.training-mode,
+.training-audience {
+    padding: 6px 10px;
+    border-radius: 20px;
+    background: #edf0fa;
+    color: #263b80;
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: capitalize;
+}
+
+.training-card h3 {
+    margin: 0 0 12px;
+    color: #263b80;
+    font-size: 20px;
+}
+
+.training-description {
+    color: #555;
+    line-height: 1.6;
+    white-space: pre-wrap;
+}
+
+.training-details {
+    margin: 18px 0;
+    padding-top: 12px;
+    border-top: 1px solid #eee;
+}
+
+.training-details p {
+    margin: 9px 0;
+    color: #555;
+    font-size: 14px;
+}
+
+.training-card-actions {
+    margin-top: 18px;
+}
+
+.training-card-actions .training-delete-btn {
+    background: #c0392b;
+}
+
+.training-error {
+    color: #c0392b;
+}
+
+.training-empty {
+    padding: 25px;
+    background: white;
+    border-radius: 10px;
+    color: #777;
+    text-align: center;
+}
+
+@media (max-width: 700px) {
+    .training-page {
+        padding: 12px;
+    }
+
+    .training-navbar {
+        align-items: flex-start;
+    }
+
+    .training-form-grid {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .training-heading h1 {
+        font-size: 25px;
+    }
+
+    .training-form-card,
+    .training-card {
+        padding: 18px;
+    }
+}
